@@ -1,0 +1,17 @@
+# venvs/env
+venv/
+.env/
+
+# secrets/keys (never commit)
+secrets/
+keys/
+*.pem
+*.key
+*.pub
+
+# large model artifacts
+*.gguf
+
+$caches/logs
+__pycache__/
+*.log
